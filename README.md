@@ -4,10 +4,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hussainalqarni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://hussain.sa)
-[![Email](https://img.shields.io/badge/Email-dev.alqarni%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://hussain.sa)
-[![X](https://img.shields.io/badge/X-@hassson__q-000000?style=for-the-badge&logo=x&logoColor=white)](https://hussain.sa)
-[![Location](https://img.shields.io/badge/Jeddah-Saudi%20Arabia-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white)](https://hussain.sa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hussainalqarni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussainalqarni)
+[![Email](https://img.shields.io/badge/Email-dev.alqarni%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.alqarni@gmail.com)
+[![X](https://img.shields.io/badge/X-@hassson__q-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/hassson_q)
+[![Location](https://img.shields.io/badge/Jeddah-Saudi%20Arabia-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/alqarni-tech)
 
 </div>
 
@@ -66,16 +66,16 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-1.svg" alt="SaaS-MultiTenant-Starter" width="100%"/></a></td>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-2.svg" alt="CleanArchitecture-Showcase" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/SaaS-MultiTenant-Starter"><img src="readme/repo-1.svg" alt="SaaS-MultiTenant-Starter" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/CleanArchitecture-Showcase"><img src="readme/repo-2.svg" alt="CleanArchitecture-Showcase" width="100%"/></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-3.svg" alt="Microservice-With-Messaging" width="100%"/></a></td>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-4.svg" alt="API-Design-Template" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/Microservice-With-Messaging"><img src="readme/repo-3.svg" alt="Microservice-With-Messaging" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/API-Design-Template"><img src="readme/repo-4.svg" alt="API-Design-Template" width="100%"/></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-5.svg" alt="DevOps-CICD-Template" width="100%"/></a></td>
-    <td width="50%"><a href="https://hussain.sa"><img src="readme/repo-6.svg" alt="GamePlatfor_interfaces" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/DevOps-CICD-Template"><img src="readme/repo-5.svg" alt="DevOps-CICD-Template" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/alqarni-tech/GamePlatfor_interfaces"><img src="readme/repo-6.svg" alt="GamePlatfor_interfaces" width="100%"/></a></td>
   </tr>
 </table>
 
@@ -103,7 +103,7 @@
 <!-- 08 · CONTACT -->
 <img src="readme/sec-contact.svg" alt="Let's Work Together" width="100%"/>
 
-<a href="https://hussain.sa"><img src="readme/contact.svg" alt="Have a platform worth building? dev.alqarni@gmail.com" width="100%"/></a>
+<a href="mailto:dev.alqarni@gmail.com"><img src="readme/contact.svg" alt="Have a platform worth building? dev.alqarni@gmail.com" width="100%"/></a>
 
 <br/><br/>
 
